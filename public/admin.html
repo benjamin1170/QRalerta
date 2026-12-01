@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Panel · PulseTag</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="wrap">
+<div class="row" style="justify-content:space-between"><h1>Panel de brazaletes</h1><button id="out">Cerrar sesión</button></div>
+<div id="result"></div>
+<h2>Agregar paciente</h2>
+<form id="f" class="panel"><div class="f2">
+<div><label for="nombre">Nombre completo</label><input id="nombre" required maxlength="150"></div>
+<div><label for="edad">Edad</label><input id="edad" type="number" min="0" max="120" required></div>
+<div><label for="sangre">Grupo sanguíneo</label><select id="sangre"><option>O+</option><option>O-</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>Desconocido</option></select></div>
+<div><label for="rut">RUT</label><input id="rut" maxlength="20"></div>
+<div><label for="alergias">Alergias (separadas por coma)</label><input id="alergias"></div>
+<div><label for="condiciones">Condiciones (separadas por coma)</label><input id="condiciones"></div>
+<div><label for="medicamentos">Medicamentos (separados por coma)</label><input id="medicamentos"></div>
+<div><label for="medico">Médico tratante</label><input id="medico" maxlength="150"></div>
+<div><label for="contacto_nombre">Contacto de emergencia</label><input id="contacto_nombre" maxlength="150"></div>
+<div><label for="contacto_tel">Teléfono del contacto</label><input id="contacto_tel" type="tel" maxlength="20" placeholder="+56912345678"></div>
+</div><div style="margin-top:12px"><label for="notas">Notas clínicas (solo personal de salud)</label><textarea id="notas" rows="3" maxlength="2000"></textarea></div>
+<div class="row" style="margin-top:14px"><button class="pri" type="submit">Crear paciente y QR</button></div><div id="fmsg"></div></form>
+<h2>Pacientes</h2><div class="panel scroll"><table><thead><tr><th>Nombre</th><th>Edad</th><th>Sangre</th><th>Brazaletes activos</th><th>Acciones</th></tr></thead><tbody id="plist"></tbody></table></div>
+<h2>Registro de accesos</h2><div class="panel scroll"><table><thead><tr><th>Fecha</th><th>Tipo</th><th>Paciente</th><th>Usuario</th><th>IP</th></tr></thead><tbody id="alist"></tbody></table></div>
+</main><script src="/static/admin.js"></script></body></html>
